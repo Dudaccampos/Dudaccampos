@@ -1,5 +1,5 @@
 <div data-importer="image" align="center">
-  <img height="200" src="https://raw.githubusercontent.com/Dudaccampos/Dudaccampos/main/assets/img_readme.png" />
+  <img height="300" src="https://raw.githubusercontent.com/Dudaccampos/Dudaccampos/main/assets/img_readme.png" />
 </div>
 
 ###
